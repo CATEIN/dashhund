@@ -1,0 +1,168 @@
+{
+  "name": "dashhund",
+  "author": "CATEIN",
+  "version": "1.5.0",
+  "description": "Learn Morse code on your Pebble",
+  "license": "Apache-2.0",
+  "repository": "github:CATEIN/dashhund",
+  "keywords": [
+    "pebble-app"
+  ],
+  "private": true,
+  "dependencies": {},
+  "pebble": {
+    "displayName": "Dashhund",
+    "uuid": "2e223aa0-baa0-49bb-ae1b-3c0d2a6bbe52",
+    "sdkVersion": "3",
+    "enableMultiJS": true,
+    "targetPlatforms": [
+      "flint",
+      "emery",
+      "gabbro"
+    ],
+    "watchapp": {
+      "watchface": false
+    },
+    "messageKeys": [],
+    "resources": {
+      "media": [
+        {
+          "type": "bitmap",
+          "name": "MENU_ICON",
+          "file": "menu_icon.png",
+          "menuIcon": true
+        },
+        {
+          "type": "raw",
+          "name": "ICON_A",
+          "file": "icons/A.pdc"
+        },
+        {
+          "type": "raw",
+          "name": "ICON_B",
+          "file": "icons/B.pdc"
+        },
+        {
+          "type": "raw",
+          "name": "ICON_C",
+          "file": "icons/C.pdc"
+        },
+        {
+          "type": "raw",
+          "name": "ICON_D",
+          "file": "icons/D.pdc"
+        },
+        {
+          "type": "raw",
+          "name": "ICON_E",
+          "file": "icons/E.pdc"
+        },
+        {
+          "type": "raw",
+          "name": "ICON_F",
+          "file": "icons/F.pdc"
+        },
+        {
+          "type": "raw",
+          "name": "ICON_G",
+          "file": "icons/G.pdc"
+        },
+        {
+          "type": "raw",
+          "name": "ICON_H",
+          "file": "icons/H.pdc"
+        },
+        {
+          "type": "raw",
+          "name": "ICON_I",
+          "file": "icons/I.pdc"
+        },
+        {
+          "type": "raw",
+          "name": "ICON_J",
+          "file": "icons/J.pdc"
+        },
+        {
+          "type": "raw",
+          "name": "ICON_K",
+          "file": "icons/K.pdc"
+        },
+        {
+          "type": "raw",
+          "name": "ICON_L",
+          "file": "icons/L.pdc"
+        },
+        {
+          "type": "raw",
+          "name": "ICON_M",
+          "file": "icons/M.pdc"
+        },
+        {
+          "type": "raw",
+          "name": "ICON_N",
+          "file": "icons/N.pdc"
+        },
+        {
+          "type": "raw",
+          "name": "ICON_O",
+          "file": "icons/O.pdc"
+        },
+        {
+          "type": "raw",
+          "name": "ICON_P",
+          "file": "icons/P.pdc"
+        },
+        {
+          "type": "raw",
+          "name": "ICON_Q",
+          "file": "icons/Q.pdc"
+        },
+        {
+          "type": "raw",
+          "name": "ICON_R",
+          "file": "icons/R.pdc"
+        },
+        {
+          "type": "raw",
+          "name": "ICON_S",
+          "file": "icons/S.pdc"
+        },
+        {
+          "type": "raw",
+          "name": "ICON_T",
+          "file": "icons/T.pdc"
+        },
+        {
+          "type": "raw",
+          "name": "ICON_U",
+          "file": "icons/U.pdc"
+        },
+        {
+          "type": "raw",
+          "name": "ICON_V",
+          "file": "icons/V.pdc"
+        },
+        {
+          "type": "raw",
+          "name": "ICON_W",
+          "file": "icons/W.pdc"
+        },
+        {
+          "type": "raw",
+          "name": "ICON_X",
+          "file": "icons/X.pdc"
+        },
+        {
+          "type": "raw",
+          "name": "ICON_Y",
+          "file": "icons/Y.pdc"
+        },
+        {
+          "type": "raw",
+          "name": "ICON_Z",
+          "file": "icons/Z.pdc"
+        }
+      ]
+    }
+  }
+}

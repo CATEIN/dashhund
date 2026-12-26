@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160"><g stroke-linecap="round" stroke-linejoin="round">
+<path d="M40 76L28 64L16 76L16 8L146 8L146 76L134 64L122 76z" fill="#FFFFFF"/>
+<path d="M40 94L28 82L16 94L16 154L146 154L146 94L134 82L122 94z" fill="#FFFFFF"/>
+<path d="M40 72L122 72L122 98L40 98z" fill="#FFFFFF"/>
+<path d="M40 76L28 64L16 76L16 8L146 8L146 76L134 64L122 76" fill="none" stroke="#000000" stroke-width="8"/>
+<path d="M40 94L28 82L16 94L16 154L146 154L146 94L134 82L122 94" fill="none" stroke="#000000" stroke-width="8"/>
+<path d="M55 85L107 85" fill="none" stroke="#FF5500" stroke-width="14"/>
+</g></svg>

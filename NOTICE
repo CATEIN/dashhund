@@ -1,0 +1,15 @@
+Dashhund
+Copyright 2026 CATEIN
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This project is based on Morse Learn by Google Creative Lab
+(https://github.com/googlecreativelab/morse-learn), Copyright 2018 Google Inc.,
+also licensed under the Apache License, Version 2.0. Used from it, with changes:
+
+  * the lesson logic, ported from JavaScript to C (src/c/game.c)
+  * the word list, deduplicated (src/c/words.h)
+  * the object chosen for each letter, and its name (src/c/picture.c)
+
+The pictures were redrawn for Pebble. Dashhund is not a Google product and is not
+endorsed by Google.

@@ -1,0 +1,8 @@
+# Pebble build output
+build/
+.lock-waf*
+*.pbw
+node_modules/
+__pycache__/
+# Raw emulator recordings; the ones in use are under store/
+gifs/

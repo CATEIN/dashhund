@@ -1,0 +1,15 @@
+Learn Morse code with your thumbs. Dashhund teaches the alphabet one letter at a time, using pictures with the dots and dashes hidden inside them: a dog with a dash for a body, a hippo with four dots, a robot, a submarine.
+
+Up is a dot, Down is a dash. You spell real words from the very first lesson. Each new letter starts with its picture, and as you learn it the picture goes away. Get stuck and it comes back.
+
+- All 26 letters, each with its own picture
+- Feel the code as vibrations, or hear it on watches with a speaker
+- Practice just the letters you choose
+- Learn all 26 to unlock numbers and a 60 second challenge
+- One-button mode: tap Down for a dot, hold it for a dash
+- Adjustable vibration, beeps and letter timing
+- Works entirely on the watch: no phone, account or internet needed
+
+For Pebble 2 Duo, Pebble Time 2 and Pebble Round 2.
+
+Based on Morse Learn by Google Creative Lab (Apache License 2.0). Dashhund is not a Google product. Source code: https://github.com/CATEIN/dashhund
