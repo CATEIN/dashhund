@@ -11,6 +11,8 @@ inside, and you spell real words from the first lesson.
 
 For Pebble 2 Duo, Pebble Time 2 and Pebble Round 2. It runs entirely on the watch.
 
+**[Get it on the Pebble appstore](https://apps.repebble.com/592e2250dc6f4899a4b7ede5)**
+
 ## Controls
 
 | Button | Action |
